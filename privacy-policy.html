@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WordClip 生词本 · 隐私政策</title>
+    <style>
+      :root {
+        color: #1c1a16;
+        background: #f7f3ec;
+        font-family: "IBM Plex Sans", "Segoe UI", "PingFang SC", sans-serif;
+        line-height: 1.6;
+      }
+      body {
+        margin: 0;
+        padding: 32px 16px 64px;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        background: #fffaf2;
+        border: 1px solid #e2d8ca;
+        border-radius: 14px;
+        padding: 28px 24px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 24px;
+      }
+      h2 {
+        margin: 28px 0 10px;
+        font-size: 18px;
+      }
+      .meta {
+        color: #6b645a;
+        font-size: 14px;
+        margin-bottom: 20px;
+      }
+      ul {
+        padding-left: 1.2em;
+      }
+      a {
+        color: #1f6f5b;
+      }
+      .note {
+        margin-top: 28px;
+        padding-top: 16px;
+        border-top: 1px solid #e2d8ca;
+        color: #6b645a;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>WordClip 生词本 · 隐私政策</h1>
+      <p class="meta">最后更新：2026-07-24 · 产品版本 0.3.0</p>
+
+      <h2>1. 概述</h2>
+      <p>
+        WordClip 生词本（下称「本扩展」）帮助用户在网页阅读时划词查询中英释义、收藏生词并进行本地复习。
+        我们重视隐私：<strong>默认不要求注册，生词数据保存在你的浏览器本地。</strong>
+      </p>
+
+      <h2>2. 我们处理哪些信息</h2>
+      <h3>2.1 保存在你设备本地的信息</h3>
+      <p>当你使用本扩展时，可能在 <code>chrome.storage.local</code> 中保存：</p>
+      <ul>
+        <li>你加入的单词或短语</li>
+        <li>对应的中文/英文释义、音标（如有）</li>
+        <li>出处信息（如页面标题、URL、书籍章节名等）</li>
+        <li>复习相关状态（学习中/已会、到期时间等）</li>
+      </ul>
+      <p>
+        上述信息仅存于你的浏览器本地扩展存储，用于生词本展示、复习与导出。
+        卸载扩展或清除扩展数据可能导致这些信息删除。
+      </p>
+
+      <h3>2.2 为查词而发送的信息</h3>
+      <p>当你划词或查询某个词时，本扩展会向词典服务发送<strong>当前查询词</strong>以获取释义：</p>
+      <ul>
+        <li>英文释义：Free Dictionary API（api.dictionaryapi.dev）</li>
+        <li>中文释义：有道词典公开查询接口（dict.youdao.com）</li>
+      </ul>
+      <p>我们不会因此创建账号，也不会把你的完整生词本上传到自建服务器（本扩展当前无自建后端）。</p>
+
+      <h3>2.3 微信读书网页版相关</h3>
+      <p>
+        在微信读书网页版（weread.qq.com），正文可能无法通过常规选区 API 读取。
+        此时扩展可能使用页面「复制」流程，并读取剪贴板中的当前选区文本，仅用于完成查词。
+      </p>
+
+      <h3>2.4 我们不收集的信息</h3>
+      <ul>
+        <li>姓名、邮箱、电话等账号身份信息（除非你另行联系我们时主动提供）</li>
+        <li>精确地理位置、支付信息、健康信息</li>
+        <li>为广告画像而进行的跨站追踪</li>
+        <li>将整页网页正文上传到我们的服务器</li>
+      </ul>
+
+      <h2>3. 信息如何使用</h2>
+      <ul>
+        <li>提供划词查义、生词本、复习、角标提醒、导出备份等核心功能</li>
+        <li>若你通过邮件反馈问题，仅使用你主动提供的内容进行沟通</li>
+      </ul>
+
+      <h2>4. 信息共享</h2>
+      <ul>
+        <li>查词请求会到达上述第三方词典接口，其处理受各自隐私政策约束</li>
+        <li>我们不会出售你的生词数据</li>
+        <li>依法需要披露时可能配合（本地数据主要由你控制）</li>
+      </ul>
+
+      <h2>5. 数据保留与删除</h2>
+      <p>
+        本地生词数据保留至你删除单条、清空，或卸载/清除扩展数据为止。
+        导出的 JSON/CSV 由你自行保管。
+      </p>
+
+      <h2>6. 儿童隐私</h2>
+      <p>本扩展面向一般用户学习场景，不面向 13 岁以下儿童收集个人信息。</p>
+
+      <h2>7. 权限说明（摘要）</h2>
+      <ul>
+        <li><strong>storage</strong>：本地保存生词与复习数据</li>
+        <li><strong>alarms</strong>：用于刷新待复习角标等调度</li>
+        <li><strong>clipboardRead</strong>：主要用于微信读书网页版读取选区文本以查词</li>
+        <li><strong>广泛网页注入</strong>：支持任意网页划词</li>
+        <li><strong>词典与微信读书域名</strong>：查词与适配</li>
+      </ul>
+
+      <h2>8. 政策变更</h2>
+      <p>我们可能更新本政策，并在本页面更新「最后更新」日期。</p>
+
+      <h2>9. 联系我们</h2>
+      <p>
+        如对本政策或数据处理有疑问，请联系：
+        <strong>请替换为你的联系邮箱@example.com</strong>
+      </p>
+
+      <p class="note">
+        使用本扩展即表示你已阅读并理解本隐私政策。若不同意，请停止使用并卸载本扩展。
+      </p>
+    </main>
+  </body>
+</html>
